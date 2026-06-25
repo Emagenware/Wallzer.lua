@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Overview",
+    "description": "What wallzer.lua can build and how the runtime is organized.",
+    "file": "/docs/README.md"
+  },
+  {
+    "title": "Quick start",
+    "description": "Create your first Wallzer script.",
+    "file": "/docs/01-quick-start.md"
+  },
+  {
+    "title": "Lifecycle",
+    "description": "2 generated API references.",
+    "file": "/docs/02-lifecycle.md"
+  },
+  {
+    "title": "Transforms and layer state",
+    "description": "6 generated API references.",
+    "file": "/docs/03-transforms.md"
+  },
+  {
+    "title": "Runtime input and environment",
+    "description": "8 generated API references.",
+    "file": "/docs/04-runtime.md"
+  },
+  {
+    "title": "Drawing",
+    "description": "10 generated API references.",
+    "file": "/docs/05-drawing.md"
+  },
+  {
+    "title": "Image effects",
+    "description": "6 generated API references.",
+    "file": "/docs/06-effects.md"
+  },
+  {
+    "title": "Integrations",
+    "description": "6 generated API references.",
+    "file": "/docs/07-integrations.md"
+  },
+  {
+    "title": "Audio",
+    "description": "2 generated API references.",
+    "file": "/docs/08-audio.md"
+  },
+  {
+    "title": "Math and collision helpers",
+    "description": "6 generated API references.",
+    "file": "/docs/09-math.md"
+  },
+  {
+    "title": "Documentation authoring",
+    "description": "How to add markdown files to the docs system.",
+    "file": "/docs/authoring.md"
+  }
+]
